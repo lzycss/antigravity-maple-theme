@@ -1,0 +1,10 @@
+{
+  "obsidianVaultPath": "~/Library/Mobile Documents/iCloud~md~obsidian/Documents/YourVault",
+  "obsidianVaultName": "YourVault",
+  "workspaceRoot": "~/YourWorkspace",
+  "projectsSubdir": "工程",
+  "deliverablesSubdir": "交付",
+  "materialsSubdir": "资料",
+  "privateVaultPrefix": "Private",
+  "switchSkinScript": "~/.gemini/antigravity/theme-patch/user/switch-skin.mjs"
+}

@@ -1,0 +1,17 @@
+{
+  "_comment": "复制本文件为 maple-theme.config.local.json 可覆盖默认路径（已在 .gitignore 中忽略）。也可用环境变量 OBSIDIAN_SNIPPETS_DIR / ANTIGRAVITY_THEME_DIR 覆盖。",
+  "paths": {
+    "assetsDir": "maple-assets",
+    "distDir": "dist",
+    "projectCssOut": "dist/claude-warm-frosted.css",
+    "projectJsSrc": "src/maple-custom.js",
+    "obsidianTemplateCss": "obsidian/snippets/小枫叶背景.css",
+    "obsidianSnippetsDir": "~/Library/Mobile Documents/iCloud~md~obsidian/Documents/YourVault/.obsidian/snippets",
+    "obsidianMapleCss": "小枫叶背景.css",
+    "obsidianKbCss": "知识库美化.css",
+    "antigravityUserCss": "~/.gemini/antigravity/theme-patch/user/custom.css",
+    "antigravityUserJs": "~/.gemini/antigravity/theme-patch/user/custom.js",
+    "antigravityThemePatchConfig": "~/.gemini/antigravity/theme-patch/user/config.json",
+    "antigravitySidecarHtml": "~/.gemini/config/plugins/workspace-hub/sidecars/workspace_hub/index.html"
+  }
+}

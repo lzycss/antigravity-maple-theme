@@ -1,0 +1,556 @@
+/* @settings
+name: 阅读与展示 · 配色
+id: reading-display
+settings:
+  - id: reading-blue
+    title: 琥珀暖铜 · 影像创作与 H3
+    type: variable-themed-color
+    format: hex
+    default-light: "#bd4d18"
+    default-dark: "#ff9e5e"
+  - id: reading-purple
+    title: 秋枫红 · AI 知识与摘要
+    type: variable-themed-color
+    format: hex
+    default-light: "#b22b24"
+    default-dark: "#ff8378"
+  - id: reading-teal
+    title: 橄榄绿 · 设计与产品与 H2
+    type: variable-themed-color
+    format: hex
+    default-light: "#3b6622"
+    default-dark: "#b4d484"
+  - id: reading-amber
+    title: 皇冠金 · 思维商业与 H1
+    type: variable-themed-color
+    format: hex
+    default-light: "#a16600"
+    default-dark: "#ffd06b"
+  - id: reading-cyan
+    title: 青松青 · 股票学习与信息
+    type: variable-themed-color
+    format: hex
+    default-light: "#1d6a6b"
+    default-dark: "#83cfcb"
+  - id: reading-pink
+    title: 玫瑰赤 · 生活备忘与重要
+    type: variable-themed-color
+    format: hex
+    default-light: "#9e3542"
+    default-dark: "#f09ca2"
+*/
+
+/* ── 一、高对比双模式色板（明净象牙白 / 深邃黑棕） ─────── */
+
+body.theme-light {
+  --reading-blue: #bd4d18;
+  --reading-purple: #b22b24;
+  --reading-teal: #3b6622;
+  --reading-amber: #a16600;
+  --reading-cyan: #1d6a6b;
+  --reading-pink: #9e3542;
+
+  --color-base-00: #fffdf9;
+  --color-base-05: #faf6ef;
+  --color-base-10: #f4ede3;
+  --color-base-20: #ede3d5;
+  --color-base-25: #e5d8c6;
+  --color-base-30: #ddd0c0;
+  --color-base-35: #ccbcab;
+  --color-base-40: #b5a392;
+  --color-base-50: #8c7869;
+  --color-base-60: #6e5b4e;
+  --color-base-70: #4d3c32;
+  --color-base-100: #160e09;
+
+  --background-primary: #fffdf9;
+  --background-primary-alt: #f7f1e8;
+  --background-secondary: #f4ede3;
+  --background-secondary-alt: #eae0d2;
+  --background-modifier-border: #ddd0c0;
+  --background-modifier-border-hover: #c7b5a1;
+  --ribbon-background: #f0e7da;
+  --ribbon-background-collapsed: #f0e7da;
+  --tab-container-background: #f4ede3;
+  --titlebar-background: #f4ede3;
+  --titlebar-background-focused: #f4ede3;
+  --status-bar-bg: #f0e7da;
+  --status-bar-text-color: #5c493d;
+
+  --text-normal: #160e09;
+  --text-folder-file: #241811;
+  --nav-item-color: #241811;
+  --nav-item-color-hover: #160e09;
+  --nav-item-color-active: #160e09;
+  --accent-strong: #0d0704;
+  --text-muted: #6e5b4e;
+  --text-faint: #948071;
+
+  --interactive-accent: #b85914;
+  --interactive-accent-hover: #99460c;
+  --text-accent: #b85914;
+  --text-accent-hover: #99460c;
+  --link-color: #b85914;
+  --link-color-hover: #99460c;
+  --internal-link-color: #b85914;
+  --external-link-color: #b85914;
+  --text-selection: rgba(184, 89, 20, 0.20);
+  --text-highlight-bg: rgba(230, 173, 56, 0.32);
+
+  --h1-color: var(--reading-amber);
+  --h2-color: var(--reading-teal);
+  --h3-color: var(--reading-blue);
+  --h4-color: var(--reading-pink);
+  --inline-title-color: var(--reading-amber);
+  --quote-color: var(--reading-blue);
+  --background-blockquote: #f7f0e6;
+  --background-code: #f5ede2;
+  --background-code-2: #ece1d2;
+  --text-color-code: #9e470f;
+  --code-normal: #1f140e;
+  --scrollbar-thumb-bg: rgba(110, 91, 78, 0.28);
+  --scrollbar-active-thumb-bg: rgba(110, 91, 78, 0.48);
+}
+
+body.theme-dark {
+  --reading-blue: #ff9e5e;
+  --reading-purple: #ff8378;
+  --reading-teal: #b4d484;
+  --reading-amber: #ffd06b;
+  --reading-cyan: #83cfcb;
+  --reading-pink: #f09ca2;
+
+  --color-base-00: #0b0807;
+  --color-base-05: #110c0a;
+  --color-base-10: #18120f;
+  --color-base-20: #201814;
+  --color-base-25: #291f1a;
+  --color-base-30: #382a22;
+  --color-base-35: #4a382d;
+  --color-base-40: #624d40;
+  --color-base-50: #8a796b;
+  --color-base-60: #b8a89a;
+  --color-base-70: #dfd5c8;
+  --color-base-100: #fbf9f6;
+
+  --background-primary: #110c0a;
+  --background-primary-alt: #1b1411;
+  --background-secondary: #0b0807;
+  --background-secondary-alt: #1e1612;
+  --background-modifier-border: #382a22;
+  --background-modifier-border-hover: #574236;
+  --ribbon-background: #0b0807;
+  --ribbon-background-collapsed: #0b0807;
+  --tab-container-background: #0b0807;
+  --titlebar-background: #0b0807;
+  --titlebar-background-focused: #0b0807;
+  --status-bar-bg: #0b0807;
+  --status-bar-text-color: #b8a89a;
+
+  --text-normal: #fbf9f6;
+  --text-folder-file: #efe8df;
+  --nav-item-color: #efe8df;
+  --nav-item-color-hover: #ffffff;
+  --nav-item-color-active: #ffffff;
+  --accent-strong: #ffffff;
+  --text-muted: #b8a89a;
+  --text-faint: #8a796b;
+
+  --interactive-accent: #ffad5c;
+  --interactive-accent-hover: #ffc280;
+  --text-accent: #ffad5c;
+  --text-accent-hover: #ffc280;
+  --link-color: #ffad5c;
+  --link-color-hover: #ffc280;
+  --internal-link-color: #ffad5c;
+  --external-link-color: #ffad5c;
+  --text-selection: rgba(255, 173, 92, 0.28);
+  --text-highlight-bg: rgba(255, 208, 107, 0.26);
+
+  --h1-color: var(--reading-amber);
+  --h2-color: var(--reading-teal);
+  --h3-color: var(--reading-blue);
+  --h4-color: var(--reading-pink);
+  --inline-title-color: var(--reading-amber);
+  --quote-color: var(--reading-blue);
+  --background-blockquote: #1b1411;
+  --background-code: #0c0907;
+  --background-code-2: #241b16;
+  --text-color-code: #ffad5c;
+  --code-normal: #f5efe7;
+  --scrollbar-thumb-bg: rgba(184, 168, 154, 0.24);
+  --scrollbar-active-thumb-bg: rgba(184, 168, 154, 0.45);
+}
+
+/* 保证正文与编辑器文字严格吃到高对比亮白/深墨色，不发灰 */
+body :is(.markdown-preview-view, .markdown-rendered),
+body .markdown-source-view.mod-cm6 .cm-content,
+body .markdown-source-view.mod-cm6 .cm-line {
+  color: var(--text-normal);
+}
+body :is(.markdown-preview-view, .markdown-rendered) strong,
+body .markdown-source-view.mod-cm6 .cm-strong {
+  color: var(--accent-strong);
+}
+
+/* ── 二、中文排版与行高 ─────────────────────────────── */
+
+body {
+  --font-text-theme: "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+  --font-family-strong: "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+  --font-family-tag: "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+  --font-family-folder-file-title: "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+  --file-line-width: 760px;
+  --line-height-normal: 1.78;
+  --line-height-main: 1.78;
+  --line-height: 1.78;
+  --p-spacing: 1em;
+  --heading-spacing: 1.8em;
+  --h1-size: 1.75em;
+  --h2-size: 1.35em;
+  --h3-size: 1.12em;
+  --strong-color: var(--accent-strong);
+  --em-color: var(--text-normal);
+}
+
+:is(.markdown-preview-view, .markdown-rendered).is-readable-line-width :is(.markdown-preview-section, .markdown-rendered),
+:is(.markdown-preview-view, .markdown-rendered) :is(.markdown-preview-section, .markdown-rendered),
+:is(.markdown-preview-view, .markdown-rendered) .markdown-preview-sizer,
+.markdown-source-view.mod-cm6 .cm-scroller {
+  line-height: 1.78;
+}
+
+.markdown-rendered { overflow-wrap: break-word; }
+
+/* ── 三、标题层级（阅读 + 实时预览统一） ──────────────── */
+
+.markdown-rendered :is(h1, h2, h3) { line-height: 1.4; }
+
+.markdown-rendered h1,
+.markdown-source-view.is-live-preview .HyperMD-header-1 {
+  color: var(--h1-color);
+}
+
+.markdown-rendered h1 {
+  position: relative;
+  padding-bottom: 0.42em;
+  border-bottom: 1px solid color-mix(in srgb, var(--reading-amber) 45%, transparent);
+}
+.markdown-rendered h1::before {
+  content: "❖ ";
+  font-size: 0.72em;
+  vertical-align: 0.12em;
+  color: var(--reading-blue);
+  opacity: 0.85;
+}
+.markdown-rendered h1::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -3.5px;
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  background: var(--reading-amber);
+  opacity: 0.85;
+}
+
+.markdown-rendered h2,
+.markdown-source-view.is-live-preview .HyperMD-header-2 {
+  color: var(--h2-color);
+  padding: 0.28em 0.65em;
+  border: 0;
+  border-left: 4px solid var(--reading-teal);
+  border-radius: 0 7px 7px 0;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--reading-teal) 14%, transparent), transparent 74%);
+}
+
+.markdown-rendered h3,
+.markdown-source-view.is-live-preview .HyperMD-header-3 {
+  color: var(--h3-color);
+  border: 0;
+  padding-bottom: 0;
+}
+
+.markdown-rendered li { margin-block: 0.3em; }
+
+.markdown-preview-view:has(.markdown-preview-section > .el-h1) .inline-title,
+.markdown-source-view:has(.HyperMD-header-1) .inline-title { display: none; }
+
+/* ── 四、Callout 与引用块 ───────────────────────────── */
+
+.markdown-rendered .callout {
+  position: relative;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36' fill='none'%3E%3Cpath d='M10 4H32V26M18 4V11H25M28 8L30 10L28 12L26 10Z' stroke='%23df9a57' stroke-opacity='0.28' stroke-width='1.2'/%3E%3C/svg%3E") right 8px top 8px / 28px 28px no-repeat,
+    color-mix(in srgb, var(--callout-color) 11%, color-mix(in srgb, var(--background-primary) 72%, transparent));
+  border: 1px solid color-mix(in srgb, var(--callout-color) 32%, transparent);
+  border-left: 4px solid var(--callout-color);
+  border-radius: 9px;
+  padding: 13px 18px;
+  box-shadow: none;
+}
+
+.markdown-rendered .callout .callout-title {
+  padding: 0;
+  background: transparent;
+  gap: 8px;
+}
+.markdown-rendered .callout .callout-content {
+  padding: 0;
+  margin-top: 6px;
+}
+.markdown-rendered .callout-content > :last-child { margin-bottom: 0; }
+
+.markdown-rendered .callout:is([data-callout="info"], [data-callout="note"], [data-callout="example"], [data-callout="question"]) {
+  --callout-color: var(--reading-cyan);
+}
+.markdown-rendered .callout:is([data-callout="tip"], [data-callout="success"]) {
+  --callout-color: var(--reading-teal);
+}
+.markdown-rendered .callout[data-callout="warning"] {
+  --callout-color: var(--reading-amber);
+}
+.markdown-rendered .callout[data-callout="abstract"] {
+  --callout-color: var(--reading-purple);
+}
+.markdown-rendered .callout[data-callout="important"] {
+  --callout-color: var(--reading-pink);
+}
+
+.markdown-rendered blockquote:not(:has(a[data-href$="00_知识库首页"])) {
+  border-left: 3px solid var(--reading-blue);
+  border-radius: 0 8px 8px 0;
+  background: var(--background-blockquote);
+  padding: 10px 16px;
+  color: var(--text-normal);
+}
+
+/* ── 五、表格（普通表格 + Dataview 统一，移除悬浮缩放） ─── */
+
+.markdown-rendered :is(img, video) { border-radius: 8px; }
+.markdown-rendered .el-table { max-width: 100%; overflow-x: auto; }
+
+:is(.markdown-preview-section, .markdown-rendered) table,
+:is(.markdown-preview-section, .markdown-rendered) table.dataview.table-view-table {
+  font-size: 0.93em;
+  border-collapse: collapse;
+  box-shadow: none;
+  border: 1px solid var(--background-modifier-border);
+}
+
+:is(.markdown-preview-section, .markdown-rendered) table:not(:is(.dataview.table-view-table, .table-editor)):active,
+:is(.markdown-preview-section, .markdown-rendered) table:not(:is(.dataview.table-view-table, .table-editor)):hover {
+  resize: none !important;
+  overflow: auto;
+}
+
+:is(.markdown-preview-section, .markdown-rendered) :is(th, td),
+:is(.markdown-preview-section, .markdown-rendered) .table-view-table :is(th, td) {
+  padding: 0.62em 0.85em;
+  font-size: inherit;
+  max-width: unset;
+  border-bottom: 1px solid color-mix(in srgb, var(--background-modifier-border) 65%, transparent);
+}
+
+body.theme-dark .markdown-rendered table th,
+body.theme-light .markdown-rendered table th,
+body.theme-dark .markdown-rendered table.dataview.table-view-table th,
+body.theme-light .markdown-rendered table.dataview.table-view-table th {
+  white-space: nowrap;
+  font-family: var(--font-text-theme);
+  font-weight: 650;
+  background: color-mix(in srgb, var(--reading-amber) 18%, color-mix(in srgb, var(--background-primary) 74%, transparent));
+  color: var(--reading-amber);
+}
+
+.markdown-rendered tbody tr:nth-child(odd),
+.markdown-rendered tbody tr:nth-child(odd) td {
+  background: color-mix(in srgb, var(--background-primary) 62%, transparent);
+}
+.markdown-rendered tbody tr:nth-child(even),
+.markdown-rendered tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--background-primary-alt) 68%, transparent);
+}
+.markdown-rendered tbody tr:hover,
+.markdown-rendered tbody tr:hover td,
+.markdown-rendered tbody tr:nth-child(odd):hover td,
+.markdown-rendered tbody tr > td:hover {
+  background: color-mix(in srgb, var(--reading-teal) 16%, color-mix(in srgb, var(--background-primary) 74%, transparent));
+}
+
+/* ── 六、代码块 ─────────────────────────────────────── */
+
+.markdown-rendered pre,
+body.theme-dark .markdown-rendered pre[class*="language-"],
+body.theme-light .markdown-rendered pre[class*="language-"] {
+  background: var(--background-code);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 9px;
+  padding: 14px 16px;
+}
+
+/* ── 七、首页卡片与图库布局 ─────────────────────────── */
+
+.markdown-preview-view.reading-home,
+.markdown-source-view.reading-home,
+.markdown-preview-view.visual-gallery,
+.markdown-source-view.visual-gallery { --file-line-width: 1000px; }
+
+.reading-home .callout[data-callout="nav"] {
+  --callout-icon: lucide-compass;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin-block: 1.4em 2em;
+}
+.reading-home .callout[data-callout="nav"] > .callout-title { display: none; }
+.reading-home .callout[data-callout="nav"] > .callout-content { margin-top: 0; }
+.reading-home .callout[data-callout="nav"] > .callout-content > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.reading-home .callout[data-callout="nav"] li {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid color-mix(in srgb, var(--topic-color) 42%, transparent);
+  border-top: 4px solid var(--topic-color);
+  border-radius: 10px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56' fill='none'%3E%3Cpath d='M16 6H50V40M28 6V16H38M44 12L46.5 14.5L44 17L41.5 14.5Z' stroke='%23df9a57' stroke-opacity='0.34' stroke-width='1.3'/%3E%3Ccircle cx='42' cy='14' r='9' stroke='%23df9a57' stroke-opacity='0.14' stroke-dasharray='2 3'/%3E%3C/svg%3E") right 8px top 8px / 44px 44px no-repeat,
+    linear-gradient(135deg,
+      color-mix(in srgb, var(--topic-color) 16%, color-mix(in srgb, var(--background-primary) 72%, transparent)),
+      color-mix(in srgb, var(--topic-color) 6%, color-mix(in srgb, var(--background-primary) 72%, transparent)));
+  color: var(--text-normal);
+  font-size: 0.88em;
+  line-height: 1.7;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.reading-home .callout[data-callout="nav"] :is(.list-bullet, li::marker) { display: none; }
+.reading-home .callout[data-callout="nav"] a.internal-link {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--topic-color);
+  font-size: 1.15em;
+  font-weight: 650;
+  text-decoration: none;
+  border-bottom: 0;
+}
+.reading-home .callout[data-callout="nav"] a.internal-link:hover {
+  background: transparent;
+  border-bottom: 0;
+}
+.reading-home .callout[data-callout="nav"] a.internal-link + br { display: none; }
+.reading-home .callout[data-callout="nav"] a.internal-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+}
+.reading-home .callout[data-callout="nav"] li:has(a:hover),
+.reading-home .callout[data-callout="nav"] li:focus-within {
+  transform: translateY(-1px);
+  border-color: var(--topic-color);
+  outline: 2px solid color-mix(in srgb, var(--topic-color) 75%, transparent);
+  outline-offset: 2px;
+}
+
+.visual-gallery .callout[data-callout="gallery"] {
+  --callout-icon: lucide-images;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+.visual-gallery .callout[data-callout="gallery"] > .callout-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 18px;
+  margin-top: 8px;
+}
+.visual-gallery .callout[data-callout="gallery"] > .callout-content > p {
+  margin: 0;
+  padding: 12px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+}
+.visual-gallery .callout[data-callout="gallery"] .image-embed { width: 100%; }
+.visual-gallery .callout[data-callout="gallery"] img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+/* ── 八、六大主题与 Blue Topaz 左侧方框目录色彩统一 ────── */
+
+.reading-home .callout[data-callout="nav"] li:nth-child(1),
+body.bt-toggle-colorful-folder.folder-style-change-options-colorful-border .nav-files-container > div > .tree-item.nav-folder:has(> .nav-folder-title[data-path="影像创作"]),
+.nav-folder-title[data-path="影像创作"] {
+  --topic-color: var(--reading-blue);
+  --tab-color: var(--reading-blue);
+}
+
+.reading-home .callout[data-callout="nav"] li:nth-child(2),
+body.bt-toggle-colorful-folder.folder-style-change-options-colorful-border .nav-files-container > div > .tree-item.nav-folder:has(> .nav-folder-title[data-path="AI知识库"]),
+.nav-folder-title[data-path="AI知识库"] {
+  --topic-color: var(--reading-purple);
+  --tab-color: var(--reading-purple);
+}
+
+.reading-home .callout[data-callout="nav"] li:nth-child(3),
+body.bt-toggle-colorful-folder.folder-style-change-options-colorful-border .nav-files-container > div > .tree-item.nav-folder:has(> .nav-folder-title[data-path="设计与产品"]),
+.nav-folder-title[data-path="设计与产品"] {
+  --topic-color: var(--reading-teal);
+  --tab-color: var(--reading-teal);
+}
+
+.reading-home .callout[data-callout="nav"] li:nth-child(4),
+body.bt-toggle-colorful-folder.folder-style-change-options-colorful-border .nav-files-container > div > .tree-item.nav-folder:has(> .nav-folder-title[data-path="思维与商业"]),
+.nav-folder-title[data-path="思维与商业"] {
+  --topic-color: var(--reading-amber);
+  --tab-color: var(--reading-amber);
+}
+
+.reading-home .callout[data-callout="nav"] li:nth-child(5),
+body.bt-toggle-colorful-folder.folder-style-change-options-colorful-border .nav-files-container > div > .tree-item.nav-folder:has(> .nav-folder-title[data-path="股票知识库"]),
+.nav-folder-title[data-path="股票知识库"] {
+  --topic-color: var(--reading-cyan);
+  --tab-color: var(--reading-cyan);
+}
+
+.reading-home .callout[data-callout="nav"] li:nth-child(6),
+body.bt-toggle-colorful-folder.folder-style-change-options-colorful-border .nav-files-container > div > .tree-item.nav-folder:has(> .nav-folder-title[data-path="生活与备忘"]),
+.nav-folder-title[data-path="生活与备忘"] {
+  --topic-color: var(--reading-pink);
+  --tab-color: var(--reading-pink);
+}
+
+body.bt-toggle-colorful-folder.folder-style-change-options-colorful-border .nav-files-container > div > .tree-item.nav-folder:has(> .nav-folder-title[data-path="智能体"]),
+.nav-folder-title[data-path="智能体"] {
+  --topic-color: var(--text-muted);
+  --tab-color: var(--text-muted);
+}
+
+.nav-folder-title[data-path]:not([data-path*="/"]) .nav-folder-title-content {
+  color: var(--topic-color, var(--text-normal));
+}
+
+@media (max-width: 600px) {
+  .reading-home .callout[data-callout="nav"] > .callout-content > ul,
+  .visual-gallery .callout[data-callout="gallery"] > .callout-content { grid-template-columns: 1fr; }
+  .visual-gallery .callout[data-callout="gallery"] img { height: auto; aspect-ratio: auto; }
+}
+@media print {
+  .reading-home .callout[data-callout="nav"] li,
+  .visual-gallery .callout[data-callout="gallery"] > .callout-content > p { break-inside: avoid; }
+  .visual-gallery .callout[data-callout="gallery"] img { height: auto; aspect-ratio: auto; }
+}

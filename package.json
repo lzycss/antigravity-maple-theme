@@ -1,0 +1,20 @@
+{
+  "name": "antigravity-maple-theme",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "High-contrast warm brown & optical frosted glass theme suite for Antigravity 2.x and Obsidian, with dynamic interactions and workspace-hub sidecar.",
+  "license": "MIT",
+  "author": "lzycss",
+  "scripts": {
+    "build": "node src/build-maple-theme.mjs",
+    "build:no-assets": "node src/build-maple-theme.mjs --no-assets",
+    "build:obsidian": "node src/build-obsidian-maple.mjs",
+    "install:theme": "node src/build-maple-theme.mjs --install",
+    "install:obsidian": "node src/build-obsidian-maple.mjs --install",
+    "check": "node src/reinstall-antigravity-theme.mjs --check",
+    "switch": "node src/switch-skin.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

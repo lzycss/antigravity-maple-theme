@@ -1,0 +1,20 @@
+{
+  "command": "node",
+  "args": [
+    "main.mjs"
+  ],
+  "display_name": "工作台看板",
+  "description": "Obsidian 知识库快捷看板、本地工程与交付状态及主题热切换控制台。",
+  "has_web_ui": true,
+  "restart_policy": "always",
+  "ui_config": {
+    "display_name": "工作台看板",
+    "views": [
+      {
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "path": "/",
+        "title": "工作台看板"
+      }
+    ]
+  }
+}

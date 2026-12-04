@@ -1,0 +1,12 @@
+{
+  "name": "workspace-hub",
+  "displayName": "工作台看板",
+  "version": "1.0.0",
+  "description": "Obsidian 知识库快捷看板、本地工程与交付状态面板，以及主题/磨砂质感热切换控制台。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开右侧工作台看板，帮我看看最近修改的 Obsidian 笔记",
+    "检查一下我本地 Google 工程和交付目录的最新项目状态",
+    "在工作台看板里帮我切换成暖炭磨砂玻璃风格"
+  ]
+}
